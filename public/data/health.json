@@ -1,8 +1,116 @@
 {
-  "checked_at": "2026-11-28T13:27:20.556Z",
+  "checked_at": "2026-11-29T13:40:44.297Z",
   "total_mods": 550,
-  "total_broken": 10,
+  "total_broken": 20,
   "broken": [
+    {
+      "id": "darkhyn--better-supplies",
+      "name": "Better Supplies",
+      "author": "darkhyn",
+      "broken_urls": [
+        {
+          "url": "https://github.com/darkhyn/Icarus_Mods/blob/main/Better_Supplies/Better_Supplies.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "corack--coracks-adlift-hide-map-info",
+      "name": "Coracks_Adlift_Hide_Map_info",
+      "author": "Corack",
+      "broken_urls": [
+        {
+          "url": "https://github.com/CorackWookie/Icarus-Mods/blob/main/Coracks_Adlift_Hide_Map_Info.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "corack--coracks-ammo-and-repair-x100",
+      "name": "Coracks_Ammo_and_Repair_x100",
+      "author": "Corack",
+      "broken_urls": [
+        {
+          "url": "https://github.com/CorackWookie/Icarus-Mods/blob/main/Coracks_Ammo_and_Repair_x100.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "corack--coracks-base-item-variations",
+      "name": "Coracks_Base_Item_Variations",
+      "author": "Corack",
+      "broken_urls": [
+        {
+          "url": "https://github.com/CorackWookie/Icarus-Mods/blob/main/Coracks_Base_Item_Variations.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "corack--coracks-expanded-pouches",
+      "name": "Coracks_Expanded_Pouches",
+      "author": "Corack",
+      "broken_urls": [
+        {
+          "url": "https://github.com/CorackWookie/Icarus-Mods/blob/main/Coracks_Expanded_Pouches.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "corack--coracks-patcher2-hunting",
+      "name": "Coracks_Patcher2_Hunting",
+      "author": "Corack",
+      "broken_urls": [
+        {
+          "url": "https://github.com/CorackWookie/Icarus-Mods/blob/main/Coracks_Patcher2_Hunting.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "corack--coracks-saddle-improvements",
+      "name": "Coracks_Saddle_Improvements",
+      "author": "Corack",
+      "broken_urls": [
+        {
+          "url": "https://github.com/CorackWookie/Icarus-Mods/blob/main/Coracks_Saddle_Improvements.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "corack--coracks-weekend-normal-weather",
+      "name": "Coracks_Weekend_Normal_Weather",
+      "author": "Corack",
+      "broken_urls": [
+        {
+          "url": "https://github.com/CorackWookie/Icarus-Mods/blob/main/Coracks_Weekend_Normal_Weather.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "bostonstrong567--eye-colors-expanded",
+      "name": "Eye Colors Expanded!",
+      "author": "Bostonstrong567",
+      "broken_urls": [
+        {
+          "url": "https://github.com/bostonstrong567/Bostonstrong567-Icarus-Mods/blob/main/Mods/More%20Drop%20Ship%20Slots/More%20Drop%20Ship%20Slots_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
     {
       "id": "hazer--higher-energy",
       "name": "Higher Energy",
@@ -11,6 +119,18 @@
         {
           "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/Higher_Energy_Production/Hazers_Higher_Energy_Production.EXMODZ",
           "status": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "intreeg--intreeg-s-4xp",
+      "name": "Intreeg's 4XP",
+      "author": "Intreeg",
+      "broken_urls": [
+        {
+          "url": "https://github.com/TheOringalIntreeg/Icarus_Mods/blob/f31f769260f4fa05855753bbdaf13e8692f64e13/Intreeg's_4XP.pak",
+          "status": 503,
           "error": null
         }
       ]
