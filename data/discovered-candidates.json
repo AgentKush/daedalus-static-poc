@@ -3,6 +3,26 @@
   "_registry_source": "https://firestore.googleapis.com/v1/projects/projectdaedalus-fb09f/databases/(default)/documents/meta/repos",
   "candidates": [
     {
+      "repo": "aaronfarmer/mod-icarus",
+      "url": "https://github.com/aaronfarmer/mod-icarus",
+      "branch": "main",
+      "file": "modinfo.json",
+      "mod_count": 4,
+      "tool_count": 0,
+      "primary_author": "Aaron Farmer",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "repo": "bananaacid/icarus-mods",
+      "url": "https://github.com/bananaacid/icarus-mods",
+      "branch": "main",
+      "file": "modinfo.json",
+      "mod_count": 1,
+      "tool_count": 0,
+      "primary_author": "BananaAcid",
+      "first_seen": "2026-11-30"
+    },
+    {
       "repo": "icarus-prophet/tempered_glass_real",
       "url": "https://github.com/icarus-prophet/tempered_glass_real",
       "branch": "main",
@@ -13,14 +33,24 @@
       "first_seen": "2026-05-03"
     },
     {
-      "repo": "lanza001/icarus_mods",
-      "url": "https://github.com/lanza001/icarus_mods",
+      "repo": "mrmarvel/qol-smelting-ores-2-to-1",
+      "url": "https://github.com/mrmarvel/qol-smelting-ores-2-to-1",
       "branch": "main",
       "file": "modinfo.json",
       "mod_count": 1,
       "tool_count": 0,
-      "primary_author": "Lanza001",
-      "first_seen": "2026-05-03"
+      "primary_author": "MrMarvel",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "repo": "scooby1337-mods/icarus-mods",
+      "url": "https://github.com/scooby1337-mods/icarus-mods",
+      "branch": "main",
+      "file": "modinfo.json",
+      "mod_count": 2,
+      "tool_count": 0,
+      "primary_author": "scooby1337",
+      "first_seen": "2026-11-30"
     },
     {
       "repo": "ska2752/icarus-mods",
