@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-23T17:40:31.057Z",
-  "checked": 548,
-  "passed": 544,
+  "checked_at": "2026-11-30T18:43:42.905Z",
+  "checked": 549,
+  "passed": 545,
   "warnings_only": 0,
   "errors": 4,
   "mods": {
@@ -1396,6 +1396,11 @@
       "exit_code": 2
     },
     "agentkush--lightweight-hauling": {
+      "status": "ok",
+      "issues": [],
+      "exit_code": 2
+    },
+    "agentkush--linked-storage": {
       "status": "ok",
       "issues": [],
       "exit_code": 2
