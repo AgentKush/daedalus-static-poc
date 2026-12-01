@@ -1,32 +1,8 @@
 {
-  "checked_at": "2026-11-30T15:59:11.451Z",
+  "checked_at": "2026-12-01T22:59:03.734Z",
   "total_mods": 551,
-  "total_broken": 18,
+  "total_broken": 14,
   "broken": [
-    {
-      "id": "corack--coracks-base-item-variations",
-      "name": "Coracks_Base_Item_Variations",
-      "author": "Corack",
-      "broken_urls": [
-        {
-          "url": "https://github.com/CorackWookie/Icarus-Mods/blob/main/Coracks_Base_Item_Variations.EXMODZ",
-          "status": 503,
-          "error": null
-        }
-      ]
-    },
-    {
-      "id": "corack--coracks-nonvisuals",
-      "name": "Coracks_NonVisuals",
-      "author": "Corack",
-      "broken_urls": [
-        {
-          "url": "https://github.com/CorackWookie/Icarus-Mods/blob/main/Coracks_NonVisuals.EXMODZ",
-          "status": 503,
-          "error": null
-        }
-      ]
-    },
     {
       "id": "hazer--higher-energy",
       "name": "Higher Energy",
@@ -88,6 +64,18 @@
       ]
     },
     {
+      "id": "z-diezel--rebalanced-zhang-hu-bow",
+      "name": "Rebalanced Zhang Hu Bow",
+      "author": "Z_Diezel",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Rebalanced_Zhang_Hu_Bow.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
       "id": "relentlessmoose--rm-caveworm-exotics",
       "name": "rm_Caveworm_Exotics",
       "author": "relentlessmoose",
@@ -112,60 +100,24 @@
       ]
     },
     {
-      "id": "z-diezel--workshop-horse-stim-implant",
-      "name": "Workshop Horse Stim Implant",
+      "id": "z-diezel--z-diezel-s-cryo-canister",
+      "name": "Z_Diezel's Cryo-canister",
       "author": "Z_Diezel",
       "broken_urls": [
         {
-          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Z_Diezel_Workshop_Horse_Stim_Implant.EXMODZ",
+          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Z_Diezel_Cryo_Canister.EXMODZ",
           "status": 503,
           "error": null
         }
       ]
     },
     {
-      "id": "z-diezel--z-diezel-s-advanced-orbital-exchange-interface",
-      "name": "Z_Diezel's Advanced Orbital Exchange Interface",
+      "id": "z-diezel--z-diezel-s-glutton-module",
+      "name": "Z_Diezel's Glutton Module",
       "author": "Z_Diezel",
       "broken_urls": [
         {
-          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Advanced_Orbital_Exchange_Interface.EXMODZ",
-          "status": 503,
-          "error": null
-        }
-      ]
-    },
-    {
-      "id": "z-diezel--z-diezel-s-god-module",
-      "name": "Z_Diezel's God Module",
-      "author": "Z_Diezel",
-      "broken_urls": [
-        {
-          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Z_Diezel_God_Module.EXMODZ",
-          "status": 503,
-          "error": null
-        }
-      ]
-    },
-    {
-      "id": "z-diezel--z-diezel-s-salt-collector",
-      "name": "Z_Diezel's Salt Collector",
-      "author": "Z_Diezel",
-      "broken_urls": [
-        {
-          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Z_Diezel_Salt_Collector.EXMODZ",
-          "status": 503,
-          "error": null
-        }
-      ]
-    },
-    {
-      "id": "z-diezel--z-diezel-s-ultra-fertilizer-spoiled-meat",
-      "name": "Z_Diezel's Ultra Fertilizer + Spoiled Meat",
-      "author": "Z_Diezel",
-      "broken_urls": [
-        {
-          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Exotic_Fertilizer_Spoiled_Meat.EXMODZ",
+          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Z_Diezel_Glutton_Module.EXMODZ",
           "status": 503,
           "error": null
         }
