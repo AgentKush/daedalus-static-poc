@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-01T22:59:03.734Z",
+  "checked_at": "2026-12-03T04:07:21.133Z",
   "total_mods": 551,
-  "total_broken": 14,
+  "total_broken": 10,
   "broken": [
     {
       "id": "hazer--higher-energy",
@@ -23,18 +23,6 @@
         {
           "url": "https://github.com/begginfokillz/icarus_carepackage_larkwell/raw/main/LarkwellCarePackage_P.pak",
           "status": 404,
-          "error": null
-        }
-      ]
-    },
-    {
-      "id": "z-diezel--level-deployables",
-      "name": "Level Deployables",
-      "author": "Z_Diezel",
-      "broken_urls": [
-        {
-          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Level_Deployables.EXMODZ",
-          "status": 503,
           "error": null
         }
       ]
@@ -64,18 +52,6 @@
       ]
     },
     {
-      "id": "z-diezel--rebalanced-zhang-hu-bow",
-      "name": "Rebalanced Zhang Hu Bow",
-      "author": "Z_Diezel",
-      "broken_urls": [
-        {
-          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Rebalanced_Zhang_Hu_Bow.EXMODZ",
-          "status": 503,
-          "error": null
-        }
-      ]
-    },
-    {
       "id": "relentlessmoose--rm-caveworm-exotics",
       "name": "rm_Caveworm_Exotics",
       "author": "relentlessmoose",
@@ -95,30 +71,6 @@
         {
           "url": "https://github.com/relentlessmoose/rm_Icarus_mods/raw/refs/heads/main/rm_Equal_Skins_P.pak",
           "status": 404,
-          "error": null
-        }
-      ]
-    },
-    {
-      "id": "z-diezel--z-diezel-s-cryo-canister",
-      "name": "Z_Diezel's Cryo-canister",
-      "author": "Z_Diezel",
-      "broken_urls": [
-        {
-          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Z_Diezel_Cryo_Canister.EXMODZ",
-          "status": 503,
-          "error": null
-        }
-      ]
-    },
-    {
-      "id": "z-diezel--z-diezel-s-glutton-module",
-      "name": "Z_Diezel's Glutton Module",
-      "author": "Z_Diezel",
-      "broken_urls": [
-        {
-          "url": "https://github.com/Z-Diezel/icarus-mods/blob/main/Z_Diezel_Glutton_Module.EXMODZ",
-          "status": 503,
           "error": null
         }
       ]
