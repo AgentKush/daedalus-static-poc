@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-10T20:00:41.466Z",
-  "total_mods": 554,
-  "total_broken": 11,
+  "checked_at": "2026-12-11T21:14:14.581Z",
+  "total_mods": 552,
+  "total_broken": 10,
   "broken": [
     {
       "id": "hazer--higher-energy",
@@ -12,18 +12,6 @@
           "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/Higher_Energy_Production/Hazers_Higher_Energy_Production.EXMODZ",
           "status": 404,
           "error": null
-        }
-      ]
-    },
-    {
-      "id": "laanp--laanp-telefly",
-      "name": "laanp-TeleFly",
-      "author": "laanp",
-      "broken_urls": [
-        {
-          "url": "https://github.com/laanp/Icarus_Mods_Separated/releases/download/v1_w261/laanp-TeleFly_v1_w261_P.pak",
-          "status": 0,
-          "error": "fetch failed"
         }
       ]
     },
