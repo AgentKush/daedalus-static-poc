@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-07T18:47:26.100Z",
-  "checked": 552,
-  "passed": 548,
+  "checked_at": "2026-12-15T00:58:19.847Z",
+  "checked": 551,
+  "passed": 547,
   "warnings_only": 0,
   "errors": 4,
   "mods": {
@@ -110,20 +110,10 @@
       "issues": [],
       "exit_code": 2
     },
-    "jimk72--bear-mount": {
-      "status": "ok",
-      "issues": [],
-      "exit_code": 2
-    },
     "venomtron--bestiary": {
       "status": "ok",
       "issues": [],
       "exit_code": 0
-    },
-    "agentkush--bestiary-fix": {
-      "status": "ok",
-      "issues": [],
-      "exit_code": 2
     },
     "venomtron--bestiary-mega": {
       "status": "ok",
@@ -2496,6 +2486,11 @@
       "exit_code": 2
     },
     "agentkush--workshop-recyclers": {
+      "status": "ok",
+      "issues": [],
+      "exit_code": 2
+    },
+    "agentkush--workshop-scroll-bar": {
       "status": "ok",
       "issues": [],
       "exit_code": 2
