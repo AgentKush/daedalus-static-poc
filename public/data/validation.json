@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T00:58:19.847Z",
+  "checked_at": "2026-12-21T14:36:01.048Z",
   "checked": 551,
   "passed": 547,
   "warnings_only": 0,
@@ -825,6 +825,11 @@
       "issues": [],
       "exit_code": 2
     },
+    "agentkush--hardcore-rebalance-pack-normal-durability": {
+      "status": "ok",
+      "issues": [],
+      "exit_code": 2
+    },
     "venomtron--harvester-1-sec": {
       "status": "ok",
       "issues": [],
@@ -1100,11 +1105,6 @@
       "issues": [],
       "exit_code": 0
     },
-    "laanp--laanp-cavemaster": {
-      "status": "ok",
-      "issues": [],
-      "exit_code": 0
-    },
     "laanp--laanp-circlebuilder": {
       "status": "ok",
       "issues": [],
@@ -1251,11 +1251,6 @@
       "exit_code": 0
     },
     "laanp--laanp-petesauxslots": {
-      "status": "ok",
-      "issues": [],
-      "exit_code": 0
-    },
-    "laanp--laanp-petesbeaconteleport": {
       "status": "ok",
       "issues": [],
       "exit_code": 0
@@ -2141,6 +2136,11 @@
       "exit_code": 2
     },
     "jimk72--slider": {
+      "status": "ok",
+      "issues": [],
+      "exit_code": 2
+    },
+    "agentkush--slow-crafting-5x": {
       "status": "ok",
       "issues": [],
       "exit_code": 2
