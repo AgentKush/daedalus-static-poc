@@ -1,44 +1,8 @@
 {
-  "checked_at": "2026-12-25T11:43:34.176Z",
-  "total_mods": 560,
-  "total_broken": 10,
+  "checked_at": "2026-12-26T11:13:00.455Z",
+  "total_mods": 494,
+  "total_broken": 7,
   "broken": [
-    {
-      "id": "hazer--higher-energy",
-      "name": "Higher Energy",
-      "author": "Hazer",
-      "broken_urls": [
-        {
-          "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/Higher_Energy_Production/Hazers_Higher_Energy_Production.EXMODZ",
-          "status": 404,
-          "error": null
-        }
-      ]
-    },
-    {
-      "id": "eric--larkwell-care-package",
-      "name": "Larkwell Care Package",
-      "author": "Eric",
-      "broken_urls": [
-        {
-          "url": "https://github.com/begginfokillz/icarus_carepackage_larkwell/raw/main/LarkwellCarePackage_P.pak",
-          "status": 404,
-          "error": null
-        }
-      ]
-    },
-    {
-      "id": "hazer--no-weather",
-      "name": "No Weather",
-      "author": "Hazer",
-      "broken_urls": [
-        {
-          "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/No Weather/Hazers_No_Weather_P.pak",
-          "status": 404,
-          "error": null
-        }
-      ]
-    },
     {
       "id": "cryorus--reasonable-water-flick-those-devices-add-on",
       "name": "Reasonable Water - Flick Those Devices Add-On",
