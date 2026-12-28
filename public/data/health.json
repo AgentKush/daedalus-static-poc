@@ -1,8 +1,433 @@
 {
-  "checked_at": "2026-12-27T11:21:21.345Z",
+  "checked_at": "2026-12-28T13:36:24.245Z",
   "total_mods": 560,
-  "total_broken": 10,
+  "total_broken": 106,
   "broken": [
+    {
+      "id": "agentkush--absolute-chaos-core",
+      "name": "Absolute Chaos - Core",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/AbsoluteChaos_Core/AbsoluteChaos_Core.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "agentkush--agent-s-hidden-things",
+      "name": "Agent's Hidden Things",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/Agents_Hidden_Things/Agents_Hidden_Things.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "bananaacid--agents-hidden-things-fix",
+      "name": "Agents_Hidden_Things_fix",
+      "author": "BananaAcid",
+      "broken_urls": [
+        {
+          "url": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/Agents_Hidden_Things_fix.patch.zip",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--all-ammo-turret",
+      "name": "All Ammo Turret",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/All_Ammo_Turret.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "apex--apex-s-compact-crafting",
+      "name": "Apex's Compact Crafting",
+      "author": "Apex",
+      "broken_urls": [
+        {
+          "url": "https://github.com/DizzyDJW/Icarus-Mods/raw/main/Apex_Compact_Crafting.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--better-pistol-turret",
+      "name": "Better Pistol Turret",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Better_Pistol_Turret.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ck-dexterhaven--bigboxstack",
+      "name": "BigBoxStack",
+      "author": "CK_Dexterhaven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/ckdextergames/Icarus_mods/raw/BigBoxStack/Dextermod_BigBoxStack_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "cryorus--cry-s-lvl-120-cap-100",
+      "name": "Cry's Lvl 120 Cap - 100%",
+      "author": "Cryorus",
+      "broken_urls": [
+        {
+          "url": "https://github.com/CryorusTheDragon/Icarus_Mods/raw/Cry's-Advanced-Leveling/Crys_Lvl120Cap_M100_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--custom-options-laptop",
+      "name": "Custom Options Laptop",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/CustomOptions_Laptop.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "darkangel--dark-electricfabricator",
+      "name": "Dark-ElectricFabricator",
+      "author": "DarkAngel",
+      "broken_urls": [
+        {
+          "url": "https://github.com/DarkEsteves/IcarusMods/raw/main/Dark-ElectricFabricator.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "darkangel--dark-workshop",
+      "name": "Dark-Workshop",
+      "author": "DarkAngel",
+      "broken_urls": [
+        {
+          "url": "https://github.com/DarkEsteves/IcarusMods/raw/main/Dark-Workshop.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ck-dexterhaven--dextermod-bifrost-titanium-crossbow",
+      "name": "Dextermod: Bifrost_Titanium_Crossbow",
+      "author": "CK_Dexterhaven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/ckdextergames/Icarus_mods/raw/Bifrost/Dextermod_BifrostCrossbow.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ck-dexterhaven--dextermod-one-hit-wonder-10",
+      "name": "Dextermod: One_Hit_Wonder_10",
+      "author": "CK_Dexterhaven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/ckdextergames/Icarus_mods/raw/OneHit/Dextermod_One_Hit_Wonder_10_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ck-dexterhaven--dextermod-one-hit-wonder-25",
+      "name": "Dextermod: One_Hit_Wonder_25",
+      "author": "CK_Dexterhaven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/ckdextergames/Icarus_mods/raw/OneHit/Dextermod_One_Hit_Wonder_25.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ck-dexterhaven--dextermod-one-hit-wonder-50",
+      "name": "Dextermod: One_Hit_Wonder_50",
+      "author": "CK_Dexterhaven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/ckdextergames/Icarus_mods/raw/OneHit/Dextermod_One_Hit_Wonder_50.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ck-dexterhaven--dextermod-one-hit-wonder-65",
+      "name": "Dextermod: One_Hit_Wonder_65",
+      "author": "CK_Dexterhaven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/ckdextergames/Icarus_mods/raw/OneHit/Dextermod_One_Hit_Wonder_65_P.pak",
+          "status": 503,
+          "error": null
+        },
+        {
+          "url": "https://github.com/ckdextergames/Icarus_mods/raw/OneHit/Dextermod_One_Hit_Wonder_65.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ck-dexterhaven--dextermod-stronger-hvac",
+      "name": "Dextermod: Stronger HVAC",
+      "author": "CK_Dexterhaven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/ckdextergames/Icarus_mods/raw/Stronger_HVAC/Dextermod_StrongerHVAC.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ck-dexterhaven--dextermod-waldopak",
+      "name": "Dextermod: WaldoPak",
+      "author": "CK_Dexterhaven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/ckdextergames/Icarus_mods/raw/WaldoPak/Dextermod_WaldoPak_Original.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "dyls123--dyls123-s-horse-cart",
+      "name": "Dyls123's Horse Cart",
+      "author": "Dyls123",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Dyls123/Icarus_Mods/raw/main/Dyls123_Horse_Cart.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--elevators",
+      "name": "Elevators",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Elevators.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "venomtron--experience",
+      "name": "Experience",
+      "author": "Venomtron",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Venomtron/Icarus-Mods/raw/main/Experience_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "agentkush--extended-wire-and-pipe-tool",
+      "name": "Extended Wire and Pipe Tool",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/Extended_Wire_and_Pipe_Tool/Extended_Wire_and_Pipe_Tool.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "theorangefloof--extraction-10-seconds",
+      "name": "Extraction 10 Seconds",
+      "author": "TheOrangeFloof",
+      "broken_urls": [
+        {
+          "url": "https://github.com/GODOFMINECRAFT4/Icarus-Mods/raw/master/TheOrangeFloof/Extraction_10_Seconds_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "theorangefloof--extraction-5-seconds",
+      "name": "Extraction 5 Seconds",
+      "author": "TheOrangeFloof",
+      "broken_urls": [
+        {
+          "url": "https://github.com/GODOFMINECRAFT4/Icarus-Mods/raw/master/TheOrangeFloof/Extraction_5_Seconds_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "agentkush--fast-processing-10x",
+      "name": "Fast Processing (10x)",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/FastProcessing_All_10x/FastProcessing_All_10x.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "agentkush--fast-processing-instant",
+      "name": "Fast Processing (Instant)",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/FastProcessing_Instant/FastProcessing_Instant.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ferani--ferani-heated-animal-bed",
+      "name": "Ferani Heated Animal Bed",
+      "author": "Ferani",
+      "broken_urls": [
+        {
+          "url": "https://github.com/FeraniShades/Icarus_Mods/raw/main/Ferani_Heated_Animal_Bed.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "ferani--ferani-s-obedience-training-base-mod",
+      "name": "Ferani's Obedience Training Base Mod",
+      "author": "Ferani",
+      "broken_urls": [
+        {
+          "url": "https://github.com/FeraniShades/Icarus_Mods/raw/main/Ferani_Obedience_Training_Base_Mod.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "hazer--fillable",
+      "name": "Fillable",
+      "author": "Hazer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/Fillable/Hazers Fillable Increased.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "agentkush--fish-and-farming-boost",
+      "name": "Fish and Farming Boost",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/Fish_Farming_Boost/Fish_Farming_Boost.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "theorangefloof--floofs-qol",
+      "name": "Floofs QOL",
+      "author": "TheOrangeFloof",
+      "broken_urls": [
+        {
+          "url": "https://github.com/GODOFMINECRAFT4/Icarus-Mods/raw/master/TheOrangeFloof/Floofs_QOL.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "agentkush--genetic-mastery",
+      "name": "Genetic Mastery",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/Genetic_Mastery/Genetic_Mastery.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--glass-buildables",
+      "name": "Glass Buildables",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Jimk_Glass_Buildables.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "globeadue--globeadue-wood-2-sap",
+      "name": "Globeadue Wood 2 Sap",
+      "author": "globeadue",
+      "broken_urls": [
+        {
+          "url": "https://github.com/jamesburt/Modding_Icarus/raw/main/Globeadue_Wood2Sap.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--halloween-pumpkins",
+      "name": "Halloween Pumpkins",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/HalloweenPumpkins.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
     {
       "id": "hazer--higher-energy",
       "name": "Higher Energy",
@@ -10,6 +435,155 @@
       "broken_urls": [
         {
           "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/Higher_Energy_Production/Hazers_Higher_Energy_Production.EXMODZ",
+          "status": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "cryorus--improved-t3-4-tools",
+      "name": "Improved T3&4 Tools",
+      "author": "Cryorus",
+      "broken_urls": [
+        {
+          "url": "https://github.com/CryorusTheDragon/Icarus_Mods/raw/Improved_T3%2B4_Tools/Improved_T3%2B4_Tools_P.pak",
+          "status": 503,
+          "error": null
+        },
+        {
+          "url": "https://github.com/CryorusTheDragon/Icarus_Mods/raw/Improved_T3%2B4_Tools/Improved_T3%2B4_Tools.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--increase-stacks",
+      "name": "Increase Stacks",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Jimk_Increase_Stacks.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--increased-slots",
+      "name": "Increased Slots",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Jimk_Increased_Slots.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--jimk-added-deployables",
+      "name": "Jimk Added Deployables",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Jimk_Added_Deployables.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--jimk-fixed-deployables",
+      "name": "Jimk Fixed Deployables",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Jimk_Fixed_Deployables.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--jimk-foundry-remake",
+      "name": "Jimk Foundry Remake",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Jimk_Foundry_Remake.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--jimk-free-lights",
+      "name": "Jimk Free Lights",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Jimk_Free_Lights.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--jimk-free-water-and-electric",
+      "name": "Jimk Free Water and Electric",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Jimk_Free_Water_and_Electric.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--jimk-larger-batteries",
+      "name": "Jimk Larger Batteries",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Larger_Batteries.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--jimk-small-electrical-wires",
+      "name": "Jimk Small Electrical wires",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Jimk_Small_Electrical_wires.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "laanp--laanp-buildersdream",
+      "name": "laanp-BuildersDream",
+      "author": "laanp",
+      "broken_urls": [
+        {
+          "url": "https://github.com/laanp/Icarus_Mods_Separated/releases/download/v1_w264/laanp-BuildersDream_v1_w264_P.pak",
+          "status": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "laanp--laanp-drillmanager",
+      "name": "laanp-DrillManager",
+      "author": "laanp",
+      "broken_urls": [
+        {
+          "url": "https://github.com/laanp/Icarus_Mods_Separated/releases/download/v1_w264/laanp-DrillManager_v1_w264_P.pak",
           "status": 404,
           "error": null
         }
@@ -28,13 +602,222 @@
       ]
     },
     {
+      "id": "thelysdexicone--lysdexic-s-crafting-time-quarter",
+      "name": "Lysdexic's Crafting Time - Quarter",
+      "author": "TheLysdexicOne",
+      "broken_urls": [
+        {
+          "url": "https://raw.githubusercontent.com/TheLysdexicOne/Icarus-Mods/main/mods-exmodz/crafting-time-quarter.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--mini-generator",
+      "name": "Mini Generator",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Mini_Generator.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "agentkush--modular-affliction-adjuster",
+      "name": "Modular Affliction Adjuster",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/Modular_Affliction_Adjuster/Modular_Affliction_Adjuster.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "hazer--more-backpack-slots",
+      "name": "More Backpack Slots",
+      "author": "Hazer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/More Backpack Slots/Hazers_More_Start_Backpack_Slots.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "agentkush--more-eye-colours",
+      "name": "More Eye Colours",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/MoreEyeColours/MoreEyeColours.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "zailfyer--mxc-cot",
+      "name": "MXC Cot",
+      "author": "Zailfyer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/zailfyer/Icarus_Mods/raw/EXMODZ/MXC_Cot.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "hazer--new-props",
+      "name": "New Props",
+      "author": "Hazer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/Props/Hazers_Props.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
       "id": "hazer--no-weather",
       "name": "No Weather",
       "author": "Hazer",
       "broken_urls": [
         {
+          "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/No Weather/Hazers_No_Weather.EXMODZ",
+          "status": 503,
+          "error": null
+        },
+        {
           "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/No Weather/Hazers_No_Weather_P.pak",
           "status": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "hazer--non-stackable-stacks",
+      "name": "Non Stackable Stacks",
+      "author": "Hazer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/Non Stackable Stacks/Hazers_Non_Stackable_Stacks.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "hazer--place-waterwheel",
+      "name": "Place WaterWheel",
+      "author": "Hazer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/Water Wheel/Hazers_Place_Water_Wheel_Everywhere.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "pr0f23ss0r--pr0finventoryextensions",
+      "name": "Pr0fInventoryExtensions",
+      "author": "Pr0f23ss0R",
+      "broken_urls": [
+        {
+          "url": "https://github.com/GODOFMINECRAFT4/Icarus-Mods/raw/master/Pr0f23ss0R/standalone/Pr0fInventoryExtensions.EXMODZ?inline=false",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "pr0f23ss0r--pr0fworkshopkits",
+      "name": "Pr0fWorkshopKits",
+      "author": "Pr0f23ss0R",
+      "broken_urls": [
+        {
+          "url": "https://github.com/GODOFMINECRAFT4/Icarus-Mods/raw/master/Pr0f23ss0R/standalone/Pr0fWorkshopKits.EXMODZ?inline=false",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "prophet--prophet-s-ai-adjustment",
+      "name": "Prophet's AI Adjustment",
+      "author": "Prophet",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Icarus-Prophet/RobExpHeMa/raw/main/Prophets_AI_Adjustment.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "prophet--prophet-s-beyond-null-experience-easi",
+      "name": "Prophet's Beyond Null EXPerience EASI",
+      "author": "Prophet",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Icarus-Prophet/Beyond-Null/raw/main/Prophets_Beyond_Null.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "hazer--queue-increased",
+      "name": "Queue increased",
+      "author": "Hazer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/Queue Increased/Hazers_Queue_Increased.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "rayven--rayvens-better-tames",
+      "name": "Rayvens_Better_Tames",
+      "author": "Rayven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Nyghtrayven/Rayven-s-Icarus-Mods/raw/main/Rayvens_Better_Tames.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "rayven--rayvens-difficulty",
+      "name": "Rayvens_Difficulty",
+      "author": "Rayven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Nyghtrayven/Rayven-s-Icarus-Mods/raw/main/Rayvens_Difficulty.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "rayven--rayvens-small-fish-lure",
+      "name": "Rayvens_Small_Fish_Lure",
+      "author": "Rayven",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Nyghtrayven/Rayven-s-Icarus-Mods/raw/main/Rayvens_Small_Fish_Lure.EXMODZ",
+          "status": 503,
           "error": null
         }
       ]
@@ -47,6 +830,42 @@
         {
           "url": "https://github.com/CryorusTheDragon/Icarus_Mods/raw/Flick-Those-Devices/ReasonableWater-Flick%20Add-On_P.pak.EXMODZ",
           "status": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--remove-g-slot-restrictions",
+      "name": "Remove G Slot Restrictions",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Remove_G_Slot_Restrictions.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "revenantkitsune--revs-total-mount-overhaul",
+      "name": "Revs_Total_Mount_Overhaul",
+      "author": "RevenantKitsune",
+      "broken_urls": [
+        {
+          "url": "https://github.com/RevenantKitsune/Revs_Icarus_Mods/raw/refs/heads/Icarus/Revs_Total_Mount_Overhaul.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "rhayvenwolf--rhayvenwolf-soyandcoconutmilk-v1-w195",
+      "name": "Rhayvenwolf-SoyandCoconutMilk_v1_w195",
+      "author": "RhayvenWolf",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Rhayvenwolf-Howler/Mods-for-Icarus-Solo/raw/main/Rhayvenwolf-SoyandCoconutMilk_v1_w195.EXMODZ",
+          "status": 503,
           "error": null
         }
       ]
@@ -76,6 +895,354 @@
       ]
     },
     {
+      "id": "relentlessmoose--rm-gh-choices",
+      "name": "rm_GH_Choices",
+      "author": "relentlessmoose",
+      "broken_urls": [
+        {
+          "url": "https://github.com/relentlessmoose/rm_Icarus_mods/raw/refs/heads/main/rm_GH_Choices_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "relentlessmoose--rm-graphics-tier-fix",
+      "name": "rm_Graphics_Tier_Fix",
+      "author": "relentlessmoose",
+      "broken_urls": [
+        {
+          "url": "https://github.com/relentlessmoose/rm_Icarus_mods/raw/refs/heads/main/rm_Graphics_Tier_Fix_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "relentlessmoose--rm-half-exp",
+      "name": "rm_Half_EXP",
+      "author": "relentlessmoose",
+      "broken_urls": [
+        {
+          "url": "https://github.com/relentlessmoose/rm_Icarus_mods/raw/refs/heads/main/rm_Half_EXP_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "relentlessmoose--rm-meta-attachments",
+      "name": "rm_Meta_Attachments",
+      "author": "relentlessmoose",
+      "broken_urls": [
+        {
+          "url": "https://github.com/relentlessmoose/rm_Icarus_mods/raw/refs/heads/main/rm_Meta_Attachments_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "relentlessmoose--rm-total-moose-experience",
+      "name": "rm_Total_Moose_Experience",
+      "author": "relentlessmoose",
+      "broken_urls": [
+        {
+          "url": "https://github.com/relentlessmoose/rm_Icarus_mods/raw/refs/heads/main/rm_Total_Moose_Experience_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "saljam--saljam-bench-separation",
+      "name": "SalJam_Bench_Separation",
+      "author": "SalJam",
+      "broken_urls": [
+        {
+          "url": "https://github.com/SalJam55/IcarusMods/raw/main/SalJam_Bench_Separation.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "bananaacid--saljam-superteslacoil-fix",
+      "name": "SalJam_SuperTeslaCoil_fix",
+      "author": "BananaAcid",
+      "broken_urls": [
+        {
+          "url": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SalJam_SuperTeslaCoil_fix.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "sarge--sarge-basic-saddle-improvements",
+      "name": "Sarge_Basic_Saddle_Improvements",
+      "author": "Sarge",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Sarge-85/Icarus-Mods/raw/main/Sarge_Basic_Saddle_Improvements.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "sarge--sarge-better-basic-animal-feed",
+      "name": "Sarge_Better_Basic_Animal_Feed",
+      "author": "Sarge",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Sarge-85/Icarus-Mods/raw/main/Sarge_Better_Basic_Animal_Feed.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "sarge--sarge-better-tamed-animals",
+      "name": "Sarge_Better_Tamed_Animals",
+      "author": "Sarge",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Sarge-85/Icarus-Mods/raw/main/Sarge_Better_Tamed_Animals.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "sarge--sarge-better-wood-buildings",
+      "name": "Sarge_Better_Wood_Buildings",
+      "author": "Sarge",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Sarge-85/Icarus-Mods/raw/main/Sarge_Better_Wood_Buildings.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "sarge--sarge-custom-crafting",
+      "name": "Sarge_Custom_Crafting",
+      "author": "Sarge",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Sarge-85/Icarus-Mods/raw/main/Sarge_Custom_Crafting.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "imc-nenabytesla-zmallbang--speederace-fix",
+      "name": "SpeederAce_fix",
+      "author": "IMC, NenabyTesla, ZmallBang",
+      "broken_urls": [
+        {
+          "url": "https://raw.githubusercontent.com/BananaAcid/Icarus-Mods/main/SpeederAce_fix.patch.zip",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "hazer--stacks-250",
+      "name": "Stacks 250",
+      "author": "Hazer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Hazer-Bazer/Icarus-Mods/raw/refs/heads/main/Stacks 250/Hazers_Increased_All_Slots_250.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "strelitsia--strel-s-instant-fish",
+      "name": "Strel's Instant Fish",
+      "author": "Strelitsia_",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Strelitsia/ICARUS-Mods/raw/refs/heads/main/Strel-Instant-Fish_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "agentkush--survey-markers",
+      "name": "Survey Markers",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/Survey_Markers/Survey_Markers.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "agentkush--tier-upgrade-forge",
+      "name": "Tier Upgrade Forge",
+      "author": "AgentKush",
+      "broken_urls": [
+        {
+          "url": "https://github.com/AgentKush/Icarus-mods/raw/main/Tier_Upgrade_Forge/Tier_Upgrade_Forge.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "venomtron--venomtron",
+      "name": "Venomtron",
+      "author": "Venomtron",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Venomtron/Icarus-Mods/raw/main/Venomtron_P.pak",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--weapons-pack-1",
+      "name": "Weapons Pack 1",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/JimK_Weapons_Pack_1.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "jimk72--windmill-generator",
+      "name": "Windmill Generator",
+      "author": "Jimk72",
+      "broken_urls": [
+        {
+          "url": "https://github.com/Jimk72/Icarus_Mods/raw/main/Jimk_Windmill_Generator.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "zailfyer--zailfyers-100-level-cap",
+      "name": "Zailfyers 100 Level Cap",
+      "author": "Zailfyer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/zailfyer/Icarus_Mods/raw/EXMODZ/Zailfyers_100_Level_Cap.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "zailfyer--zailfyers-charcoal-and-ash",
+      "name": "Zailfyers Charcoal and Ash",
+      "author": "Zailfyer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/zailfyer/Icarus_Mods/raw/EXMODZ/Zailfyers_Charcoal_And_Ash.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "zailfyer--zailfyers-deep-ore-extraction-limited",
+      "name": "Zailfyers Deep Ore Extraction Limited",
+      "author": "Zailfyer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/zailfyer/Icarus_Mods/raw/EXMODZ/Zailfyers_Deep_Ore_Extraction_limited.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "zailfyer--zailfyers-moduals",
+      "name": "Zailfyers Moduals",
+      "author": "Zailfyer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/zailfyer/Icarus_Mods/raw/EXMODZ/Zailfyers_Moduals.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "zailfyer--zailfyers-more-world-bosses",
+      "name": "Zailfyers More World Bosses",
+      "author": "Zailfyer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/zailfyer/Icarus_Mods/raw/EXMODZ/Zailfyers_More_World_Bosses.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "zailfyer--zailfyers-starter-kits",
+      "name": "Zailfyers Starter Kits",
+      "author": "Zailfyer",
+      "broken_urls": [
+        {
+          "url": "https://github.com/zailfyer/Icarus_Mods/raw/EXMODZ/Zailfyers_Starter_Kits.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "zayon--zay-all-stacks-0-5k",
+      "name": "Zay - All Stacks [0.5k]",
+      "author": "Zayon",
+      "broken_urls": [
+        {
+          "url": "https://github.com/zayonarts/Icarus_Mods/raw/refs/heads/main/Stack_Mods/Zay_All_Stacks_0.5k/Zay_All_Stacks_0.5k.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "zayon--zay-all-stacks-5k",
+      "name": "Zay - All Stacks [5k]",
+      "author": "Zayon",
+      "broken_urls": [
+        {
+          "url": "https://github.com/zayonarts/Icarus_Mods/raw/refs/heads/main/Stack_Mods/Zay_All_Stacks_5k/Zay_All_Stacks_5k.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "zayon--zay-all-weights-25",
+      "name": "Zay - All Weights [-25%]",
+      "author": "Zayon",
+      "broken_urls": [
+        {
+          "url": "https://github.com/zayonarts/Icarus_Mods/raw/refs/heads/main/Weight_Mods/Zay_All_Weights_25/Zay_All_Weights_25.EXMODZ",
+          "status": 503,
+          "error": null
+        }
+      ]
+    },
+    {
       "id": "zenethian--zen-enable-t4-butcher",
       "name": "zen-Enable T4 Butcher",
       "author": "Zenethian",
@@ -94,7 +1261,7 @@
       "broken_urls": [
         {
           "url": "https://raw.githubusercontent.com/jgentil/IcarusMods/refs/heads/main/zen-EnableT4Smoker_P.pak",
-          "status": 404,
+          "status": 503,
           "error": null
         }
       ]
